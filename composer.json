@@ -1,0 +1,45 @@
+{
+    "name": "zlinio/sdk",
+    "description": "Official PHP client for the zlin.io URL shortener API.",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "keywords": [
+        "zlinio",
+        "zlin.io",
+        "url-shortener",
+        "short-link",
+        "sdk",
+        "api-client"
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zlinio\\Sdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zlinio\\Sdk\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-text"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "homepage": "https://github.com/zlin-io/sdk-php",
+    "support": {
+        "issues": "https://github.com/zlin-io/sdk-php/issues",
+        "source": "https://github.com/zlin-io/sdk-php"
+    }
+}
